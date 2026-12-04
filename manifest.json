@@ -1,32 +1,42 @@
 {
-    "product": "SRPhotoCapture",
-    "version": "3.6.9",
-    "mandatory": false,
-    "releaseDate": "2026-11-13",
-    "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v3.6.9/SRPhotoCapture_v-3.6.9.exe",
-    "sha256": "3c9081ba96fb2c28c2df5fa4b96a0b67728b49ea09336f13d76a4ca452af9946",
-    "message": "v3.6.9: Phone companion improvements, live portal automation & request number support, and stability enhancements.",
-    "fileSize": 116413171,
-    "products": [
-        {
-            "product": "SRPhotoCapture",
-            "version": "3.6.9",
-            "mandatory": false,
-            "releaseDate": "2026-11-13",
-            "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v3.6.9/SRPhotoCapture_v-3.6.9.exe",
-            "sha256": "3c9081ba96fb2c28c2df5fa4b96a0b67728b49ea09336f13d76a4ca452af9946",
-            "message": "v3.6.9: Phone companion improvements, live portal automation & request number support, and stability enhancements.",
-            "fileSize": 116413171
-        },
-        {
-            "product": "LYRA",
-            "version": "2.3",
-            "mandatory": false,
-            "releaseDate": "2026-11-25",
-            "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v2.3/LYRA_v2.3.zip",
-            "sha256": "78021b8d8a4fa8bf7523edee980a60e9aa0e268647d5bf783ca2eeb0b1cedbbb",
-            "message": "v2.3: payment gateway fix - bookingInitPayment left to SPA Pay & Book, bank radio verified, live gateway countdown and IRCTC rejection reporting.",
-            "fileSize": 375345
-        }
-    ]
+    "product":  "SRPhotoCapture",
+    "version":  "3.6.9",
+    "mandatory":  false,
+    "releaseDate":  "2026-11-13",
+    "downloadUrl":  "https://github.com/srsjony/Softwareupdates/releases/download/v3.6.9/SRPhotoCapture_v-3.6.9.exe",
+    "sha256":  "3c9081ba96fb2c28c2df5fa4b96a0b67728b49ea09336f13d76a4ca452af9946",
+    "message":  "v3.6.9: Phone companion improvements, live portal automation \u0026 request number support, and stability enhancements.",
+    "fileSize":  116413171,
+    "products":  [
+                     {
+                         "product":  "SRPhotoCapture",
+                         "version":  "3.6.9",
+                         "mandatory":  false,
+                         "releaseDate":  "2026-11-13",
+                         "downloadUrl":  "https://github.com/srsjony/Softwareupdates/releases/download/v3.6.9/SRPhotoCapture_v-3.6.9.exe",
+                         "sha256":  "3c9081ba96fb2c28c2df5fa4b96a0b67728b49ea09336f13d76a4ca452af9946",
+                         "message":  "v3.6.9: Phone companion improvements, live portal automation \u0026 request number support, and stability enhancements.",
+                         "fileSize":  116413171
+                     },
+                     {
+                         "product":  "LYRA",
+                         "version":  "2.3",
+                         "mandatory":  false,
+                         "releaseDate":  "2026-11-25",
+                         "downloadUrl":  "https://github.com/srsjony/Softwareupdates/releases/download/v2.3/LYRA_v2.3.zip",
+                         "sha256":  "78021b8d8a4fa8bf7523edee980a60e9aa0e268647d5bf783ca2eeb0b1cedbbb",
+                         "message":  "v2.3: payment gateway fix - bookingInitPayment left to SPA Pay \u0026 Book, bank radio verified, live gateway countdown and IRCTC rejection reporting.",
+                         "fileSize":  375345
+                     },
+                     {
+                         "product":  "HallMark",
+                         "version":  "1.0.0.0",
+                         "mandatory":  false,
+                         "releaseDate":  "2026-12-04",
+                         "downloadUrl":  "https://github.com/srsjony/Softwareupdates/releases/download/hallmark-v1.0.0.0/HallMark_v1.0.0.0.zip",
+                         "sha256":  "9a14ff3f876f17545f0c38f1d39b7eb32672e4cfacc97be411fb3a5fb4e38c07",
+                         "message":  "HallMark 1.0.0.0: workspace modernization, default rates, Cash Book/Pending List improvements, and auto-update support.",
+                         "fileSize":  5511080
+                     }
+                 ]
 }
