@@ -20,14 +20,14 @@
     },
     {
       "product": "LYRA",
-      "version": "2.5",
+      "version": "2.6",
       "kind": "exe",
       "mandatory": false,
-      "releaseDate": "2026-12-27",
-      "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v2.5/LYRA_v2.5_win_x64.exe",
-      "sha256": "7112c6566248fa4edece75da4131b291eaaf9beb4d1f0117da6687e25079e379",
-      "message": "v2.5: Nuitka onefile build with self-updating exe swap",
-      "fileSize": 101179904
+      "releaseDate": "2026-12-28",
+      "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v2.6/LYRA_v2.6_win_x64.exe",
+      "sha256": "1cc97b7caacd655b42aaabf78c641fd7209b8fdf371c73e4460d9aadf9fdb4a2",
+      "message": "v2.6: silent auto-update on every launch, automatic exe replacement",
+      "fileSize": 128075776
     },
     {
       "product": "HallMark",
