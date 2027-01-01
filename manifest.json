@@ -20,14 +20,14 @@
     },
     {
       "product": "LYRA",
-      "version": "2.6",
+      "version": "2.7",
       "kind": "exe",
       "mandatory": false,
-      "releaseDate": "2026-12-28",
-      "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v2.6/LYRA_v2.6_win_x64.exe",
-      "sha256": "1cc97b7caacd655b42aaabf78c641fd7209b8fdf371c73e4460d9aadf9fdb4a2",
-      "message": "v2.6: silent auto-update on every launch, automatic exe replacement",
-      "fileSize": 128075776
+      "releaseDate": "2027-01-01",
+      "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v2.7/LYRA_v2.7_win_x64.exe",
+      "sha256": "317e1c792b7d29ed7a93d471f4d58ea9268626da686c6ac07c0c755ae17108c8",
+      "message": "v2.7: multi-pair QR inline fix, 3-pair limit, faster startup, WAL portal",
+      "fileSize": 128110080
     },
     {
       "product": "HallMark",
