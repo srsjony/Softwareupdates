@@ -20,14 +20,14 @@
     },
     {
       "product": "LYRA",
-      "version": "2.7",
+      "version": "2.8",
       "kind": "exe",
       "mandatory": false,
-      "releaseDate": "2027-01-01",
-      "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v2.7/LYRA_v2.7_win_x64.exe",
-      "sha256": "317e1c792b7d29ed7a93d471f4d58ea9268626da686c6ac07c0c755ae17108c8",
-      "message": "v2.7: multi-pair QR inline fix, 3-pair limit, faster startup, WAL portal",
-      "fileSize": 128110080
+      "releaseDate": "2027-01-03",
+      "downloadUrl": "https://github.com/srsjony/Softwareupdates/releases/download/v2.8/LYRA_v2.8_win_x64.exe",
+      "sha256": "2a7797a2fb42a15faeb085e8762fc5224cfe5f3cfdfb34fc0d45f2aed2fec937",
+      "message": "v2.8: portal login mobile layout fix, Turnstile compact on phones, error banner no longer shrinks the form",
+      "fileSize": 101294080
     },
     {
       "product": "HallMark",
